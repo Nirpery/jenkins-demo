@@ -22,7 +22,7 @@ pipeline {
 
         stage('Deploy') {
             steps {
-                echo 'Deploy step (just a demo)...'
+                echo 'Deploy step (Nir Test)...'
             }
         }
     }
